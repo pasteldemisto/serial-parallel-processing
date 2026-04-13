@@ -1,4 +1,3 @@
-# soma_paralela.py
 import multiprocessing
 
 def worker(args):
